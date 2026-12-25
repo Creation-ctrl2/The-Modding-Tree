@@ -39,5 +39,12 @@ addLayer("ach", {
         return player.anp.points.gte(1)
       },
     },
+    15: {
+      name: "Kaboom!",
+      tooltip: "Complete the first String challenge.",
+      done() {
+        return hasChallenge("S", 11)
+      },
+    }
   },
 })
