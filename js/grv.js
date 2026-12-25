@@ -72,6 +72,34 @@ addLayer("grv", {
       done() {
         return player.grv.total.gte(10)
       }
+    },
+    4: {
+      requirementDescription: "15 total Gravitrons",
+      effectDescription: "Keep <i>String buyables and challenges.</i> Oh, and gain 1% of Strings per second.",
+      done() {
+        return player.grv.total.gte(15)
+      }
+    },
+    5: {
+      requirementDescription: "35 total Gravitrons",
+      effectDescription: "Unlock more String upgrades. Keep String upgrades 21 to 25.",
+      done() {
+        return player.grv.total.gte(35)
+      }
+    },
+    6: {
+      requirementDescription: "250 total Gravitrons",
+      effectDescription: "Unlock Gravitron upgrades.",
+      done() {
+        return player.grv.total.gte(250)
+      }
+    },
+    7: {
+      requirementDescription: "1500 total Gravitrons and Gravitron Upgrade 15",
+      effectDescription: "Unlock a new layer, add 1% to String generation.",
+      done() {
+        return false
+      }
     }
   }
 })
