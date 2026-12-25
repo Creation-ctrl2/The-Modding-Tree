@@ -41,8 +41,7 @@ function achievementStyle(layer, id){
     let style = []
     if (ach.image){ 
         style.push({'background-image': 'url("' + ach.image + '")'})
-    } 
-    if (!hasAchievement(layer, id)) style.push({'visibility': 'hidden'})
+    }
     style.push(ach.style)
     return style
 }
