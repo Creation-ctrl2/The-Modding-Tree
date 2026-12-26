@@ -323,6 +323,10 @@ addLayer("S", {
         if (hasMilestone("anp", 2)) {
             keptUpgs = player[this.layer].upgrades.filter(id => Math.floor(id / 10) === 1)
         }
+        if (hasMilestone("grv", 4)) {
+            keep.push("buyables")
+            keep.push("challenges")
+        }
         layerDataReset(this.layer, keep)
         player[this.layer].upgrades = keptUpgs
     }
